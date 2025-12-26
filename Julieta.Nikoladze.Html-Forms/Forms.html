@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <form method="post" action="#">
+        <iframe id="bg-frame" src="../styles/effect.html"></iframe>
+        <fieldset><legend>Pilot Credentials</legend></fieldset>
+        <legend for="pilot-name">Pilot Name</legend>
+        <input type="text" id="pilot-name" name="pilot-name" required placeholder="Enter name">
+
+        <label for="access_code">Access Code</label>
+        <input type="password" id="access_code" name="access_code" required>
+
+        <label for="command_email">Command Email</label>
+        <input type="email" id="command_email" name="command_email" required>
+
+        <fieldset><legend>Vessel Diagnostics</legend></fieldset>
+        <label for="hull_Damage (%)">Hull Damage (%)</label>
+        <input type="number" id="hull_Damage (%)" name="hull_Damage (%)" required>
+
+        <label for="emergency_level">Emergency Level</label>
+        <input type="text" id="emergency_level" name="emergency_level" required>
+        <select id="emergency_level" name="emergency_level">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <fieldset><legend>Mission Log & Evidence</legend></fieldset>
+        <label for="sos_message">SOS Message</label>
+        <textarea id="sos_message" name="sos_message" rows="3" cols="50%"></textarea>
+
+        <div>
+            <input type="checkbox" id="quarantine" name="quarantine" value="yes">
+            <label for="quarantine">I agree to quarantine protocols</label>
+            <label for="checkbox" id="quarantine"></label>
+        </div>
+
+        <button type="submit">INITIATE TRANSMISSION</button>
+        <button type="reset">RESET SYSTEM</button>
+    </form>
+    <script src="./scripts/launch.js"></script>
+</body>
